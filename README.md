@@ -4,6 +4,6 @@ Welcome to my engine based on Psych Engine 1.0.4 by ShadowMario, just for mods :
 
 WORKING ON WINLATOR AFEI MOD
 
-PROJECT COMPLETED!
+Minerva Engine return: 5/1/2027
 
-I'll give reasons. I don't have time to program anymore. I'm not motivated to keep trying the engine. My PC will stop running Windows and switch to Android x86. Thanks for understanding and for your interest in the Minerva Engine :)
+Reason for my return: A few months ago, I got a MacBook—my main PC, which currently runs Fedora and has an AMD 3020e processor. I plan to install an optimized version of Windows on it so I can keep working on the engine. I’ll be adding new mods and trying to fix some bugs. Happy holidays, Happy Three Kings' Day, and enjoy the *roscón* on January 5th! :)
